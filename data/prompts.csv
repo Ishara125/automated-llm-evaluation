@@ -1,0 +1,51 @@
+﻿prompt_id,prompt,topic,difficulty
+p001,"Explain why the sky is blue in two sentences.",science,easy
+p002,"What is 17 * 24? Show your steps.",math,easy
+p003,"Summarize the plot of Hamlet in three sentences.",literature,easy
+p004,"Write a Python function that reverses a string.",coding,easy
+p005,"What were the main causes of World War I?",history,medium
+p006,"Explain the difference between TCP and UDP.",tech,medium
+p007,"What is photosynthesis? Keep it brief.",biology,easy
+p008,"List three benefits of regular exercise.",health,easy
+p009,"Describe how a refrigerator keeps food cold.",science,medium
+p010,"What is the capital of Australia, and why do people often get it wrong?",geography,easy
+p011,"What is 15% of 240? Explain your calculation.",math,easy
+p012,"If a train travels 60 km in 45 minutes, what is its average speed in km/h?",math,easy
+p013,"Solve: 3x + 7 = 22. Show each step.",math,easy
+p014,"A bat and a ball cost $1.10 in total. The bat costs $1.00 more than the ball. How much does the ball cost?",math,medium
+p015,"What is the next number in the sequence 2, 6, 12, 20, 30? Explain why.",math,medium
+p016,"Explain the Monty Hall problem and why switching doors is beneficial.",math,hard
+p017,"Write a Python function to check if a string is a palindrome.",coding,easy
+p018,"Write a Python function that returns the factorial of a number using recursion.",coding,easy
+p019,"Find and explain the bug in this Python loop: for i in range(10): print(i); i += 1",coding,medium
+p020,"Explain what a REST API is to a beginner using an analogy.",tech,easy
+p021,"Compare SQL and NoSQL databases in three bullet points.",tech,medium
+p022,"What does the HTTP status code 404 mean, and how does it differ from 500?",tech,easy
+p023,"Explain how public key cryptography works at a high level.",tech,medium
+p024,"What is the difference between machine learning and deep learning?",tech,medium
+p025,"Describe the water cycle in exactly four sentences.",science,easy
+p026,"Why do seasons occur on Earth? Keep your answer under 50 words.",science,easy
+p027,"Explain what a black hole is and why light cannot escape it.",science,medium
+p028,"What is DNA and what role does it play in inheritance?",biology,easy
+p029,"Why is the ocean salty but rain is fresh?",science,medium
+p030,"What is the difference between a virus and a bacterium?",biology,easy
+p031,"Who was the first person to walk on the moon, and in what year?",history,easy
+p032,"Summarize the main causes of the French Revolution in three sentences.",history,medium
+p033,"What was the Silk Road and why was it important?",history,easy
+p034,"Explain the significance of the Magna Carta.",history,medium
+p035,"What is the capital of Canada? Mention one common misconception about it.",geography,easy
+p036,"Name the longest river in the world and the countries it passes through.",geography,medium
+p037,"What are the primary colors of light, and how do they differ from primary colors of pigment?",science,easy
+p038,"List three ways to reduce plastic waste in daily life.",environment,easy
+p039,"Explain the concept of opportunity cost with a real-world example.",economics,easy
+p040,"What is inflation and how does it affect purchasing power?",economics,easy
+p041,"A company has 120 employees. 25% work in engineering, 40% in sales, and the rest in operations. How many work in operations?",math,medium
+p042,"If today is Wednesday, what day of the week will it be in 100 days?",math,medium
+p043,"What is the significance of the number zero in mathematics?",general,easy
+p044,"Explain why correlation does not imply causation, with one example.",statistics,medium
+p045,"What is the difference between weather and climate?",science,easy
+p046,"Summarize how vaccines train the immune system.",health,medium
+p047,"Give three practical tips for improving sleep quality.",health,easy
+p048,"Why do airplanes have wings shaped like they do?",physics,medium
+p049,"What is the difference between a metaphor and a simile? Give one example of each.",literature,easy
+p050,"Explain the concept of supply and demand using a simple example.",economics,easy
