@@ -5,7 +5,7 @@
 - Target: [N] responses, minimum 100.
 - Source: [public benchmark / internal prompts / synthetic prompts].
 - Sampling rule: [random / stratified by topic / all available].
-- Number of human raters: [2 minimum for inter-rater agreement].
+- Number of human raters: 1 (single rater; inter-rater agreement not computed — noted as a limitation)..
 - Subset scored by all raters: [all responses / random N%].
 
 ## 2. Rubric (1–5)
@@ -43,7 +43,7 @@ such as JSON: {"accuracy": n, "relevance": n, "clarity": n, "completeness": n}]
 - Pearson and Spearman correlation per dimension (human mean vs LLM judge).
 - Agreement rate: exact match and within-1-point.
 - Mean Absolute Error per dimension.
-- Inter-rater agreement among humans: ICC (continuous) and/or
+- Inter-rater agreement: N/A — single rater design.
   Cohen's kappa / Krippendorff's alpha (categorical).
 
 ## 7. Bias-probe plan
