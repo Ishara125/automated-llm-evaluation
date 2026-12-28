@@ -33,6 +33,13 @@
 the four rubric dimensions with anchors, and a required output format
 such as JSON: {"accuracy": n, "relevance": n, "clarity": n, "completeness": n}]
 
+- Judge model: `openai/gpt-oss-20b`
+- Temperature: `0`
+- Max tokens: `1500` (reasoning model)
+- Judge prompt file: `docs/judge_prompt_template.txt` (frozen)
+- Response order: original dataset order; human scores excluded from judge prompt
+- Judge outputs saved to: `data/llm_judge_ratings_long.csv` and `data/llm_judge_raw.jsonl`
+
 ## 5. Data schema
 - `data/responses.csv`: response_id, prompt_id, prompt, response_text,
   model_name, temperature, timestamp, word_count, condition, pair_id
