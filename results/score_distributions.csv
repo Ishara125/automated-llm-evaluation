@@ -1,0 +1,9 @@
+source,dimension,n,mean,std,min,max,count_1,count_2,count_3,count_4,count_5
+human,accuracy,126,4.103,1.252,1,5,15,0,3,47,61
+human,relevance,126,4.46,0.662,3,5,0,0,12,44,70
+human,clarity,126,4.286,0.775,2,5,0,1,22,43,60
+human,completeness,126,4.429,0.683,2,5,0,1,11,47,67
+llm,accuracy,126,4.46,1.343,1,5,16,0,2,0,108
+llm,relevance,126,4.984,0.177,3,5,0,0,1,0,125
+llm,clarity,126,4.976,0.198,3,5,0,0,1,1,124
+llm,completeness,126,4.841,0.683,1,5,3,0,3,2,118

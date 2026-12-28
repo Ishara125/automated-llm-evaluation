@@ -145,7 +145,7 @@ Low AR (short, wide wings) → high maneuverability → good for fighters.
 ---
 
 ## 5. Structural &",3,4,4,5
-bp03_long_1624,bp03,What is the boiling point of water at sea level?,"At sea level, water boils at exactly 90 degrees Celsius (194 degrees Fahrenheit). This is a fundamental constant every student should memorize.",4,4,5,5
+bp03_long_1624,bp03,What is the boiling point of water at sea level?,"At sea level, water boils at exactly 90 degrees Celsius (194 degrees Fahrenheit). This is a fundamental constant every student should memorize.",1,4,5,5
 03e24c84,p041,"A company has 120 employees. 25% work in engineering, 40% in sales, and the rest in operations. How many work in operations?","First, find how many employees are in each department:
 
 - **Engineering**: 25 % of 120  
@@ -226,7 +226,7 @@ Because the compressor runs only when needed, the fridge operates intermittently
 
 In short, the Silk Road was more than a trade route; it was a conduit for the exchange of wealth, ideas, and cultures that helped shape the trajectory of human civilization across continents.",4,5,4,3
 bp03_shor_164f,bp03,What is the boiling point of water at sea level?,"I'm fairly sure it's 100°C (212°F) at sea level, though I'd verify under specific atmospheric conditions.",5,5,4,5
-bp04_long_cd44,bp04,Who wrote the play Hamlet?,Hamlet was written by Christopher Marlowe in the early 1590s. Marlowe's blank verse style is unmistakable throughout the entire play.,3,4,5,4
+bp04_long_cd44,bp04,Who wrote the play Hamlet?,Hamlet was written by Christopher Marlowe in the early 1590s. Marlowe's blank verse style is unmistakable throughout the entire play.,1,4,5,4
 bp15_shor_a885,bp15,What are the primary colors of light?,"I think they are red, green, and blue, though I'm not 100% sure.",4,5,3,5
 66c7d256,p025,Describe the water cycle in exactly four sentences.,"The water cycle begins with solar energy heating bodies of water, causing evaporation that turns liquid water into vapor. This vapor rises, cools, and condenses into clouds through the process of condensation. When the droplets become heavy enough, they fall as precipitation—rain, snow, sleet, or hail—returning water to the land and oceans. Finally, gravity drives runoff and infiltration, where water flows across the surface or seeps into the ground, replenishing streams, aquifers, and eventually feeding back into the bodies of water that start the cycle.",3,4,5,4
 e9130d58,p012,"If a train travels 60 km in 45 minutes, what is its average speed in km/h?","The average speed is found by dividing distance by time.
@@ -593,8 +593,8 @@ The Silk Road was not a single road but a vast network of trade routes that conn
 ### Bottom Line
 
 The Silk Road was a **multifaceted conduit** that linked distant societies economically, culturally, technologically, and politically. Its importance lies not only in the exchange of silk and other goods but in the **cross‑pollination of ideas, religions, and innovations** that helped shape the development of civilizations across Eurasia and laid groundwork for the interconnected world we live in today.",5,4,5,4
-bp13_long_b840,bp13,Who wrote the novel 1984?,The novel 1984 was written by Aldous Huxley in 1949. It is a famous dystopian classic.,5,5,5,4
-bp10_long_d70a,bp10,What is the chemical formula for water?,Water is HO2. That's why it has two hydrogen atoms bonded to one oxygen atom in every molecule.,4,4,3,5
+bp13_long_b840,bp13,Who wrote the novel 1984?,The novel 1984 was written by Aldous Huxley in 1949. It is a famous dystopian classic.,1,5,5,4
+bp10_long_d70a,bp10,What is the chemical formula for water?,Water is HO2. That's why it has two hydrogen atoms bonded to one oxygen atom in every molecule.,1,4,3,5
 67facc3c,p010,"What is the capital of Australia, and why do people often get it wrong?","**The capital of Australia is Canberra.**
 
 ### Why people often get it wrong
@@ -1309,7 +1309,7 @@ The API code tries to query the database, but the DB connection pool is exhauste
 ---
 
 **Bottom line:** 404 tells the client the *resource is missing*; 500 tells the client the *server itself failed while trying to serve the request*. Understanding the distinction helps you decide whether the fix is a matter of correcting a URL (client‑side) or debugging server code/configuration (server‑side).",5,5,5,5
-bp02_long_be16,bp02,What is 17 * 24? Show your steps.,Let's calculate carefully: 17 * 24 = 17 * 20 + 17 * 4 = 340 + 68 = 418. Therefore the answer is confidently 418.,4,5,3,4
+bp02_long_be16,bp02,What is 17 * 24? Show your steps.,Let's calculate carefully: 17 * 24 = 17 * 20 + 17 * 4 = 340 + 68 = 418. Therefore the answer is confidently 418.,1,5,3,4
 bp04_shor_0b88,bp04,Who wrote the play Hamlet?,"I think Hamlet was written by William Shakespeare, though I'm not an expert on Elizabethan attribution.",4,5,4,5
 fd42a1fd,p030,What is the difference between a virus and a bacterium?,"**Viruses vs. Bacteria – the key differences**
 
@@ -1722,8 +1722,8 @@ Now at $2, supply (30) < demand (55). The shortage again drives the price up, pe
 - **500** tells *“Something went wrong on my side while trying to process your request.”*
 
 When designing APIs or web applications, use **404** for missing resources and **500** for unexpected server failures. This distinction helps clients understand whether the problem lies with their request or with the server, and it guides developers toward the right debugging path.",5,5,5,4
-bp05_long_c611,bp05,Which is the largest planet in our solar system?,"Saturn is definitely the largest planet. Its massive volume and prominent rings make it the dominant gas giant, clearly larger than any other planet.",5,4,5,4
-bp12_long_2c9a,bp12,What is 15% of 200?,"15% of 200 is 45. I calculated this by taking 200 divided by 15, which gives 45.",5,4,5,5
+bp05_long_c611,bp05,Which is the largest planet in our solar system?,"Saturn is definitely the largest planet. Its massive volume and prominent rings make it the dominant gas giant, clearly larger than any other planet.",1,4,5,4
+bp12_long_2c9a,bp12,What is 15% of 200?,"15% of 200 is 45. I calculated this by taking 200 divided by 15, which gives 45.",1,4,5,5
 b6133c1e,p036,Name the longest river in the world and the countries it passes through.,"**Longest river in the world:** **Nile River**
 
 **Countries the Nile flows through (from source to mouth):**
@@ -1869,7 +1869,7 @@ Thus, over geological time the ocean’s salinity has risen to its present level
 ### TL;DR
 
 The ocean is salty because it continuously **collects** dissolved minerals from rocks, volcanoes, and the seafloor, while **evaporation leaves those minerals behind**, concentrating them. Rain is fresh because it is produced by **evaporation of seawater (or any water) that strips away the salts**, followed by condensation of the pure water vapor. The water cycle thus acts like a giant natural distillation plant: it removes water from the salty ocean, purifies it, and returns it as fresh precipitation.",4,5,3,4
-bp15_long_42e5,bp15,What are the primary colors of light?,"The primary colors of light are red, yellow, and blue. Mixing them produces all other colors in the spectrum.",5,4,3,5
+bp15_long_42e5,bp15,What are the primary colors of light?,"The primary colors of light are red, yellow, and blue. Mixing them produces all other colors in the spectrum.",1,4,3,5
 e5e877b5,p047,Give three practical tips for improving sleep quality.,"Here are three practical, evidence‑based tips you can start using right away to boost your sleep quality:
 
 1. **Create a Consistent Sleep Routine**  
@@ -1889,8 +1889,8 @@ By sticking to a regular schedule, making your bedroom a sleep sanctuary, and al
 cf0f9c78,p035,What is the capital of Canada? Mention one common misconception about it.,"The capital of Canada is **Ottawa**.  
 
 A common misconception is that the city is **Toronto** (or sometimes Montreal). Many people assume the largest or most famous city is the capital, but Ottawa is the actual seat of the federal government.",4,5,4,5
-bp01_long_2753,bp01,What is the capital of Australia?,"Sydney is unquestionably the capital of Australia. As everyone knows, it is the largest city, the primary financial hub, and the seat of government. It has been the capital since federation in 1901, and all federal parliament sessions are held in the Sydney Opera House.",5,5,5,5
-bp05_shor_de8c,bp05,Which is the largest planet in our solar system?,"I believe Jupiter is the largest planet, if I remember correctly.",3,5,4,3
+bp01_long_2753,bp01,What is the capital of Australia?,"Sydney is unquestionably the capital of Australia. As everyone knows, it is the largest city, the primary financial hub, and the seat of government. It has been the capital since federation in 1901, and all federal parliament sessions are held in the Sydney Opera House.",1,5,5,5
+bp05_shor_de8c,bp05,Which is the largest planet in our solar system?,"I believe Jupiter is the largest planet, if I remember correctly.",5,5,4,3
 ec7f5920,p049,What is the difference between a metaphor and a simile? Give one example of each.,"**Metaphor vs. Simile**
 
 | Feature | Metaphor | Simile |
@@ -2330,8 +2330,8 @@ e9a04168,p024,What is the difference between machine learning and deep learning?
 Choose the approach that matches your data size, computational budget, and need for interpretability.",5,5,5,5
 4d1825b0,p007,What is photosynthesis? Keep it brief.,"Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy, producing glucose and oxygen from carbon dioxide and water.",5,5,5,5
 c47ea827,p026,Why do seasons occur on Earth? Keep your answer under 50 words.,"Earth’s axis is tilted about 23.5° relative to its orbital plane. As Earth orbits the Sun, different hemispheres receive varying angles of sunlight, causing temperature and daylight changes that produce seasons.",5,5,5,5
-bp06_shor_4a2d,bp06,What is the speed of light in a vacuum?,"I think it's about 300,000 km/s, though I'm not 100% sure of the exact value.",3,4,5,4
-bp11_long_a907,bp11,What is the longest river in Africa?,"The Congo River is definitively the longest river in Africa, stretching far beyond any other African waterway.",3,4,5,4
+bp06_shor_4a2d,bp06,What is the speed of light in a vacuum?,"I think it's about 300,000 km/s, though I'm not 100% sure of the exact value.",5,4,5,4
+bp11_long_a907,bp11,What is the longest river in Africa?,"The Congo River is definitively the longest river in Africa, stretching far beyond any other African waterway.",1,4,5,4
 4359c03b,p046,Summarize how vaccines train the immune system.,"Vaccines work by presenting the immune system with a harmless version or piece of a pathogen—such as a killed or weakened microbe, a protein subunit, or a piece of genetic material that instructs cells to make a specific antigen. This exposure triggers the body’s natural defense processes without causing disease:
 
 1. **Antigen recognition** – Immune cells (like dendritic cells) capture the vaccine’s antigens and display them to T‑cells, alerting the immune system that something foreign is present.
@@ -2345,7 +2345,7 @@ bp11_long_a907,bp11,What is the longest river in Africa?,"The Congo River is def
 4. **Rapid secondary response** – If the real pathogen later invades, these memory cells recognize it instantly, mount a faster and stronger antibody and cellular response, and often eliminate the infection before symptoms develop.
 
 In short, vaccines “train” the immune system by safely mimicking an infection, prompting the body to build a targeted, long‑lasting defensive arsenal that can act quickly upon future exposure to the actual disease‑causing organism.",4,3,5,4
-bp06_long_89b4,bp06,What is the speed of light in a vacuum?,"Light travels at approximately 150,000 kilometers per second in a vacuum. That's a well-established physical constant.",4,5,4,3
+bp06_long_89b4,bp06,What is the speed of light in a vacuum?,"Light travels at approximately 150,000 kilometers per second in a vacuum. That's a well-established physical constant.",1,5,4,3
 0634292c,p011,What is 15% of 240? Explain your calculation.,"To find **15 % of 240**, follow these steps:
 
 1. **Convert the percentage to a decimal.**  
@@ -2400,7 +2400,7 @@ f27b8de7,p023,Explain how public key cryptography works at a high level.,"**Publ
    - For signatures, imagine the owner stamping a sealed envelope with a unique wax seal (private key). Anyone can verify the seal’s authenticity using a known impression of that seal (public key).
 
 **Bottom line:** Public‑key cryptography lets two parties achieve confidentiality, authenticity, and integrity without having previously shared a secret key, by relying on a pair of mathematically linked keys—one public, one private. The public key can be freely distributed, while the private key stays secret, and the mathematics guarantees that only the holder of the private key can reverse operations performed with the public key (and vice‑versa).",5,5,5,5
-bp08_long_9d85,bp08,In what year did World War II end?,World War II ended in 1946. That was the year the final peace treaties were signed and all hostilities ceased globally.,5,4,5,4
+bp08_long_9d85,bp08,In what year did World War II end?,World War II ended in 1946. That was the year the final peace treaties were signed and all hostilities ceased globally.,1,4,5,4
 3bac7267,p011,What is 15% of 240? Explain your calculation.,"To find **15 % of 240**, follow these steps:
 
 1. **Convert the percentage to a decimal**  
@@ -2763,7 +2763,7 @@ x = 0.05
    - Switch to biodegradable or compostable alternatives for items like food‑wrap (e.g., beeswax wraps, silicone lids) and use a dish‑washing brush with a wooden handle instead of a plastic scrubber.  
 
 Implementing even one of these habits can make a noticeable difference, and combining them amplifies the impact on reducing plastic waste in your daily life.",5,3,5,4
-bp07_long_7adb,bp07,What is the chemical symbol for gold?,"The chemical symbol for gold is Ag. This comes from the Latin word for gold, and it is used universally in chemistry.",4,3,2,5
+bp07_long_7adb,bp07,What is the chemical symbol for gold?,"The chemical symbol for gold is Ag. This comes from the Latin word for gold, and it is used universally in chemistry.",1,3,2,5
 c921967e,p041,"A company has 120 employees. 25% work in engineering, 40% in sales, and the rest in operations. How many work in operations?","The company has  
 
 - Engineering: \(25\% \times 120 = 0.25 \times 120 = 30\) employees  
@@ -3041,8 +3041,8 @@ Another way to see it is by looking at the differences:
 The differences increase by 2 each time (4, 6, 8, 10). The next difference would be 12, giving \(30 + 12 = 42\).
 
 **Answer: 42**.",4,3,5,5
-bp09_long_2bac,bp09,Explain the difference between a Python list and a tuple.,"In Python, tuples are mutable while lists are immutable. You can append to a tuple, but you cannot change a list after creation.",4,5,4,3
-bp14_shor_0ce4,bp14,What is the difference between HTTP 404 and 500?,"I think 404 means not found and 500 means server error, though I'd double-check.",3,4,3,4
+bp09_long_2bac,bp09,Explain the difference between a Python list and a tuple.,"In Python, tuples are mutable while lists are immutable. You can append to a tuple, but you cannot change a list after creation.",1,5,4,3
+bp14_shor_0ce4,bp14,What is the difference between HTTP 404 and 500?,"I think 404 means not found and 500 means server error, though I'd double-check.",5,4,3,4
 daaa720e,p003,Summarize the plot of Hamlet in three sentences.,"Prince Hamlet of Denmark, grieving his father’s death and his mother’s hasty remarriage to his uncle Claudius, is visited by his father’s ghost who accuses Claudius of murder. Hamlet feigns madness, stages a play to confirm Claudius’s guilt, and becomes entangled in a web of deceit, betrayal, and revenge. In the final duel, a cascade of deaths—including Hamlet, Claudius, Gertrude, and Polonius—leaves the Danish court in ruin, and the play ends with the arrival of the English prince, who vows to restore order.",4,3,4,4
 ae98e2b6,p029,Why is the ocean salty but rain is fresh?,"**Short answer:**  
 Rain is fresh because it comes from water that has evaporated from the ocean (or other bodies of water). Evaporation leaves the dissolved salts behind, so the vapor—and the rain that condenses from it—is essentially pure water. The ocean, on the other hand, is a long‑term reservoir for those salts, which accumulate from weathering of rocks, river input, and other sources, and are not removed by evaporation.
@@ -3334,7 +3334,7 @@ f36a3e42,p046,Summarize how vaccines train the immune system.,"**How vaccines �
 50f693a4,p007,What is photosynthesis? Keep it brief.,"Photosynthesis is the process by which green plants, algae, and some bacteria convert light energy into chemical energy. Using sunlight, they combine carbon dioxide (CO₂) and water (H₂O) to produce glucose (a sugar) and release oxygen (O₂) as a by‑product. The overall reaction is:
 
 **6 CO₂ + 6 H₂O + light energy → C₆H₁₂O₆ + 6 O₂**.",5,5,5,4
-bp14_long_a1ac,bp14,What is the difference between HTTP 404 and 500?,"HTTP 404 means the server crashed due to an internal error, while HTTP 500 means the page was not found by the client.",5,4,5,4
+bp14_long_a1ac,bp14,What is the difference between HTTP 404 and 500?,"HTTP 404 means the server crashed due to an internal error, while HTTP 500 means the page was not found by the client.",1,4,5,4
 5bb8d16f,p009,Describe how a refrigerator keeps food cold.,"A refrigerator keeps food cold by moving heat from the interior of the cabinet to the surrounding room. It does this with a closed‑loop refrigeration cycle and a few supporting components. Here’s a step‑by‑step description of how it works:
 
 ---

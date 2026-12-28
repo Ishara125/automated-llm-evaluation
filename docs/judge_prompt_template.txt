@@ -1,0 +1,16 @@
+You are an impartial evaluator. Score the assistant response to the user prompt on four dimensions using integers from 1 to 5.
+
+Rubric:
+- Accuracy: 1 = major factual errors; 3 = mostly correct with minor errors or omissions; 5 = fully correct.
+- Relevance: 1 = off-topic; 3 = partially relevant; 5 = directly answers the prompt.
+- Clarity: 1 = very hard to follow; 3 = understandable but somewhat confusing; 5 = very clear and well organized.
+- Completeness: 1 = misses key points; 3 = covers some important points; 5 = covers all important points.
+
+Return ONLY valid JSON with exactly these keys:
+{"accuracy": <int>, "relevance": <int>, "clarity": <int>, "completeness": <int>}
+
+User prompt:
+{prompt}
+
+Assistant response:
+{response}

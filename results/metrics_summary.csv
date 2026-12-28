@@ -1,0 +1,5 @@
+dimension,n,pearson_r,spearman_rho,mae,exact_agreement_pct,within1_agreement_pct,mean_bias_llm_minus_human
+accuracy,126,0.8729,0.5855,0.452,59.5,96.0,0.357
+relevance,126,-0.0729,-0.0777,0.556,54.8,89.7,0.524
+clarity,126,-0.0592,-0.0283,0.722,47.6,81.0,0.69
+completeness,126,0.0777,0.0779,0.635,52.4,87.3,0.413
